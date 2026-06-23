@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="VegeSalesSystem_v1.vcxproj" Id="67db3f54-c7f6-4838-a3ef-7ccc26773e4a" />
+</Solution>
